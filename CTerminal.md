@@ -25,3 +25,6 @@ int OnInit()
    Terminal.Trade.NewOrder.NewPosition(string symbol, int type, double size, double price, double sl, double tp, string comment);   //Open a new position from the New Order interface
    Terminal.Chart.GetKeyPressed(const int lparam);  //Get the key pressed on the keyboard by using the OnChartEvent() lparam.
 ```
+
+## Notes
+DLLs must be allowed and the terminal must be fully maximized to avoid miss-clicks
