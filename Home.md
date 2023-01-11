@@ -23,3 +23,10 @@ This framework has the following classes:
 - [CTrading](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTrading) - To handle and control all the trading activities
 - [CIndicators](https://github.com/justupcorp/Just_MQL_Framework/wiki/CIndicators) - To handle indicators in both versiones using the MQL4 structure
 - [CError](https://github.com/justupcorp/Just_MQL_Framework/wiki/CError) - To handle MQL and internal framework errors
+
+### Optional Libraries
+These libraries are not required to use the built-in MQL functions, however, it has some useful classes and methods that can help you to solve problems solved by us and other external libraries added to the framework. <br>
+If you do NOT want to load these files into your project, go to the file `main.mqh` and delete the line `#define INCLUDE_LIBRARIES`. With that all this optional libraries will not be included in your project. <br>
+
+List:
+- [CChart](https://github.com/justupcorp/Just_MQL_Framework/wiki/CChart) - To handle chart, and some useful chart objects like a logo, and a debug button during your development.
