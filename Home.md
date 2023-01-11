@@ -1,5 +1,10 @@
-# Just_MQL_Framework
-A cross-language framework that allows you to code your scripts and EAs only once and use it on both MT4 &amp; MT5.
+# Just_MQL_Framework | Documentation
+![GitHub](https://img.shields.io/github/license/justupcorp/Just_MQL_Framework?color=blue)
+![Repository Last Release](https://img.shields.io/github/v/release/justupcorp/Just_MQL_Framework?color=light_green)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/justupcorp/Just_MQL_Framework?label=download%20size)
+<br>
+A cross-language framework that allows you to code your scripts and EAs only once and use it on both MT4 &amp; MT5. <br>
+Inspired in [MQL_Easy](https://github.com/Denn1Ro/MQL_Easy) framework.
 
 # Installation
 1. Download/clone the repository into your `MQL4/Include` and `MQL5/Include` folders.
@@ -18,6 +23,7 @@ This framework has the following classes:
 - [CTerminal](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTerminal) - To control the Metatrader terminal buttons
 - [CTrading](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTrading) - To handle and control all the trading activities
 - [CIndicators](https://github.com/justupcorp/Just_MQL_Framework/wiki/CIndicators) - To handle indicators in both versiones using the MQL4 structure
+- [CError](https://github.com/justupcorp/Just_MQL_Framework/wiki/CError) - To handle MQL and internal framework errors
 
 The wiki is currently being made, please, be patient.
 
@@ -30,4 +36,4 @@ If you want to collaborate directly with the project, please, feel free to reach
 - [@JoniGG](https://github.com/JoniGG)
 
 # TODO
-- Add `CError class` to handle MQL4 & MQL5 error descriptions
+Extend the framework features with other useful libraries that works in both languages
