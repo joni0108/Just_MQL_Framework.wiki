@@ -41,3 +41,8 @@ void OnChartEvent(const int id,const long& lparam,const double& dparam,const str
 
 ## Notes
 You must call the non-default class constructor in the `OnInit()` or `OnStart` function before using the rest of the class methods. Use `<objName>.Constructor(<parameters>);` for doing that.
+
+## Required
+Please, add the following websites to the `Metatrader WebRequest Allowed Addresses`:
+- https://discord.com -> For using the discord methods.
+- https://api.telegram.com -> For using the telegram methods.
