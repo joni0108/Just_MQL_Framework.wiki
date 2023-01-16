@@ -1,9 +1,10 @@
-# Just_MQL_Framework | Documentation
+ Just_MQL_Framework
 ![GitHub](https://img.shields.io/github/license/justupcorp/Just_MQL_Framework?color=blue)
 ![Repository Last Release](https://img.shields.io/github/v/release/justupcorp/Just_MQL_Framework?color=light_green)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/justupcorp/Just_MQL_Framework?label=download%20size)
 <br>
 A cross-language framework that allows you to code your scripts and EAs only once and use it on both MT4 &amp; MT5. <br>
+Inspired in [MQL_Easy](https://github.com/Denn1Ro/MQL_Easy) framework.
 
 # Installation
 1. Download/clone the repository into your `MQL4/Include` and `MQL5/Include` folders.
@@ -18,11 +19,13 @@ This framework has the following classes:
 - [CAccount](https://github.com/justupcorp/Just_MQL_Framework/wiki/CAccount) - To get all the account information
 - [CTextFiles](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTextFile) - To handle text files on a very easy way
 - [CLogs](https://github.com/justupcorp/Just_MQL_Framework/wiki/CLogs) - To handle logs files with a predefined format
+- [CCSVFile](https://github.com/justupcorp/Just_MQL_Framework/wiki/CCSVFile) - To handle `CSV` files very easy, includes fuctions to read, modify, and find values into a specific cell using `rows & columns` coordinates system.
 - [CTicks](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTicks) - To handle the candles values
 - [CTerminal](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTerminal) - To control the Metatrader terminal buttons
 - [CTrading](https://github.com/justupcorp/Just_MQL_Framework/wiki/CTrading) - To handle and control all the trading activities
 - [CIndicators](https://github.com/justupcorp/Just_MQL_Framework/wiki/CIndicators) - To handle indicators in both versiones using the MQL4 structure
 - [CError](https://github.com/justupcorp/Just_MQL_Framework/wiki/CError) - To handle MQL and internal framework errors
+
 
 ### Optional Libraries
 These libraries are not required to use the built-in MQL functions, however, it has some useful classes and methods that can help you to solve problems solved by us and other external libraries added to the framework. <br>
