@@ -15,7 +15,7 @@ However, you can read data from the file without knowing these parameters, but y
 
 - You must count columns and rows from cell A1 to the last cell with `data != ""`, drawing a mental rectangle over the data. See the example below: <br>
 
-![Img1](res/img1.png)
+![Img1](https://github.com/justupcorp/Just_MQL_Framework/tree/main/docs/res/img1.png)
 
 <br>
 Let's try another example:
@@ -25,7 +25,7 @@ In this example, we accidentally added a `value` to the cell `M72` which extende
 
 <br>
 
-![Img2](res/img2.png)
+![Img2](https://github.com/justupcorp/Just_MQL_Framework/tree/main/docs/res/img2.png)
 
 # Installation
 1. **You need to call the framework in the beginning of your script, see the main [README](../README.md) file for more information.**
@@ -193,11 +193,11 @@ int OnInit()
 
 **Output:**
 
-![CCSVFile class example](res/img3.png)
+![CCSVFile class example](https://github.com/justupcorp/Just_MQL_Framework/tree/main/docs/res/img3.png)
 
-Check the flow-chart below to see a compact and visual undertanding on how to call the class methods:
+Check the flow-chart below to see a compact and visual understanding on how to call the class methods:
 
-![CCSVFile class flow-chart](res/flowcharts/CCSVFile.png)
+![CCSVFile class flow-chart](https://github.com/justupcorp/Just_MQL_Framework/tree/main/docs/res/flowcharts/CCSVFile.png)
 
 # Errors
 - `ERR_FILE_OPEN` - The file could not be opened.
