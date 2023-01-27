@@ -70,4 +70,4 @@ int OnInit()
 
 Check the flow-chart below to see a compact and visual undertanding on how to call the class methods:
 
-![CError class flow-chart](res/flowcharts/CError.png)
+![CError class flow-chart](https://github.com/justupcorp/Just_MQL_Framework/blob/main/docs/res/flowcharts/CError.png)
