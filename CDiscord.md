@@ -90,7 +90,7 @@ int OnInit()
 
 Check the flow-chart below to see a compact and visual undertanding on how to call the class methods:
 
-![CDiscord class flow-chart](res/flowcharts/CDiscord.png)
+![CDiscord class flow-chart](https://github.com/justupcorp/Just_MQL_Framework/blob/main/docs/res/flowcharts/CDiscord.png)
 
 # Errors
 The class doesn't throw any errors. However, if you see that the message or screenshot is not being sent, check the following:
